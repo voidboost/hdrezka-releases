@@ -3,12 +3,12 @@
     <channel>
         <title>HDrezka</title>
         <item>
-            <title>1.0.83</title>
-            <pubDate>Sun, 13 Dec 2026 19:41:20 +0000</pubDate>
-            <sparkle:version>84</sparkle:version>
-            <sparkle:shortVersionString>1.0.83</sparkle:shortVersionString>
+            <title>1.0.84</title>
+            <pubDate>Thu, 17 Dec 2026 23:51:53 +0000</pubDate>
+            <sparkle:version>85</sparkle:version>
+            <sparkle:shortVersionString>1.0.84</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/voidboost/hdrezka-swiftui/releases/download/1.0.83/HDrezka.dmg" length="26372005" type="application/octet-stream" sparkle:edSignature="zfJuQ0yRJRkFx91ZW21/nLKJeciRl3PexL5Gtlf6GQNHTzPJEC6rISPpWxkSgT4fpymjiAAlwsYfs6EIr7OtAw=="/>
+            <enclosure url="https://github.com/voidboost/hdrezka-swiftui/releases/download/1.0.84/HDrezka.dmg" length="26443909" type="application/octet-stream" sparkle:edSignature="TgXx3mNwSJTIN30daoLm0l0Y05qQyIBgfLM+jDUzwalysRFkSaFhru4guwWoL0+JeFr06855P0yO2ztibmXWCA=="/>
         </item>
     </channel>
 </rss>
